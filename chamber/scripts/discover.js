@@ -61,7 +61,7 @@ function createPlaceCard(place, index) {
     image.decoding = "async";
     const caption = createElement("figcaption", "photo-credit");
     const photoLink = createElement("a", "photo-credit-link", `Photo reference: ${place.photoCredit}`);
-    photoLink.href = place.photoSource;
+    photoLink.href = place.sourceUrl;
     photoLink.target = "_blank";
     photoLink.rel = "noopener noreferrer";
     caption.append(photoLink);
@@ -95,6 +95,7 @@ function openPlaceDialog(placeId) {
     dialogDescription.textContent = place.description;
     dialogSource.href = place.sourceUrl;
     dialogPhotoSource.textContent = `Photo reference: ${place.photoCredit}`;
+    dialogPhotoSource.href = place.sourceUrl;
     placeDialog.showModal();
 }
 
@@ -106,8 +107,8 @@ discoverGrid?.addEventListener("click", (e) => {
     if (button) openPlaceDialog(button.dataset.placeId);
 });
 
-dialogClose?.addEventListener("click", () => placeDialog.closest());
+dialogClose?.addEventListener("click", () => placeDialog.close());
 
 placeDialog?.addEventListener("click", (e) => {
-    if (e.target === placeDialog) placeDialog.closest();
+    if (e.target === placeDialog) placeDialog.close();
 });
