@@ -16,6 +16,11 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
         column-gap: 1.5rem;
     }
+
+    article.place-card.place-dunas {
+        width: 64%;
+        justify-self: center;
+    }
 }
 
 @media screen and (min-width: 48rem) {
@@ -366,5 +371,156 @@
 
     .membership-info-link:hover {
         text-decoration-thickness: 2px;
+    }
+}
+
+@media screen and (min-width: 40.0625rem) and (max-width: 64rem) {
+    .discover-intro {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: end;
+        gap: 1.5rem;
+    }
+
+    .discover-location {
+        min-width: 12rem;
+    }
+
+    .section-heading-row {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: end;
+    }
+
+    .discover-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-template-areas:
+            "muref rodadora"
+            "muref parque"
+            "museo-arte plaza"
+            "catedral casa"
+            "dunas dunas";
+        gap: 1.1rem;
+    }
+
+    .place-card {
+        grid-template-areas:
+            "title"
+            "image"
+            "address"
+            "description"
+            "action";
+        padding: 1rem;
+    }
+
+    .place-figure {
+        aspect-ratio: 3 / 2;
+    }
+
+    article.place-card.place-muref p {
+        font-size: 1.6rem;
+    }
+
+    article.place-card.place-muref h2 {
+        font-size: 2.4rem;
+    }
+}
+
+@media screen and (min-width: 64.0625rem) {
+    .discover-intro {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: end;
+        gap: 2rem;
+    }
+
+    .discover-location {
+        min-width: 14rem;
+    }
+
+    .section-heading-row {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: end;
+    }
+
+    .discover-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-areas:
+            "muref muref rodadora rodadora"
+            "parque casa museo-arte museo-arte"
+            "plaza plaza plaza catedral"
+            "dunas dunas dunas dunas";
+        grid-auto-rows: minmax(14rem, auto);
+        gap: 1.25rem;
+    }
+
+    .place-card {
+        grid-template-columns: minmax(7rem, 0.85fr) minmax(0, 1fr);
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "title title"
+            "image address"
+            "image description"
+            "image action";
+        align-content: stretch;
+        gap: 0.65rem 0.9rem;
+        padding: 1rem;
+    }
+
+    .place-figure {
+        min-height: 11rem;
+    }
+
+    .place-image {
+        height: auto;
+    }
+
+    .place-muref,
+    .place-rodadora,
+    .place-dunas {
+        grid-template-columns: minmax(10rem, 0.95fr) minmax(0, 1fr);
+    }
+
+    .place-muref .place-figure,
+    .place-rodadora .place-figure,
+    .place-dunas .place-figure {
+        min-height: 13rem;
+    }
+
+    .place-muref .place-image,
+    .place-rodadora .place-image,
+    .place-dunas .place-image {
+        height: 100%;
+        min-height: 11rem;
+    }
+
+    .place-description {
+        font-size: 0.84rem;
+    }
+
+    .place-address {
+        font-size: 0.76rem;
+    }
+}
+
+@media (hover: hover) and (min-width: 40.0625rem) {
+    .place-figure .place-image {
+        transition: transform 240ms ease, filter 240ms ease;
+    }
+
+    .place-figure:hover .place-image {
+        transform: scale(1.055);
+        filter: saturate(1.16) contrast(1.04);
+    }
+
+    .place-card {
+        transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
+    }
+
+    .place-card:hover {
+        border-color: var(--color-text-soft);
+        box-shadow: var(--shadow-card);
+        transform: translateY(-2px);
     }
 }
