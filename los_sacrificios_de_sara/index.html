@@ -3,20 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Discover Los Sacrificios de Sara, a novel about sacrifice, family, resilience, and hope.">
+    <meta name="description" content="Discover Los Sacrificios de Sara, a psychological drama novel about loss, obsession, hope, and the cost of searching for the truth.">
     <meta name="author" content="Lorenzo Iván Salamanca Córdoba">
     <meta name="theme-color" content="#462536">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Los Sacrificios de Sara | Home">
-    <meta property="og:description" content="Discover Sara's journey through hardship, resilience, and hope.">
+    <meta property="og:title" content="Los Sacrificios de Sara | Official Book Website">
+    <meta property="og:description" content="Discover Sara's journey through hardship, resilience, and hope. Explore the story, its themes, and its world.">
     <meta property="og:image" content="https://imagepaste.org/i/np7ttpdw.webp">
+    <meta property="og:url" content="https://zigzagalloy01.github.io/wdd231/los_sacrificios_de_sara/index.html">
     <title>Los Sacrificios de Sara | Home</title>
     <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles/styles.css">
-    <script src="scripts/main.js" defer></script>
+    <script type="module" src="scripts/main.js"></script>
 </head>
 <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -32,8 +33,7 @@
             </div>
             <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
                 <a href="index.html" aria-current="page">Home</a>
-                <a href="characters.html">Characters</a>
-                <a href="themes.html">Themes</a>
+                <a href="characters.html">Characters &amp; Themes</a>
                 <a href="contact.html">Contact</a>
             </nav>
         </div>
@@ -41,16 +41,21 @@
     <main class="page-shell main-content" id="main-content">
         <section class="home-hero" aria-labelledby="hero-title">
             <div class="hero-media">
-                <img class="hero-image" src="https://imagepaste.org/i/np7ttpdw.webp" alt="Cover of Los Sacrificios de Sara" width="1000" height="716" fetchpriority="high" decoding="async">
+                <img class="hero-image" src="https://imagepaste.org/i/np7ttpdw.webp" alt="Softcover edition of Los Sacrificios de Sara" width="1000" height="716" fetchpriority="high" decoding="async">
             </div>
             <div class="hero-content">
-                <p class="eyebrow">A psychological drama novel</p>
+                <p class="eyebrow">A psychological drama novel · Part I</p>
                 <h1 id="hero-title">A Story of Strength and Sacrifice</h1>
                 <p>Discover Sara's journey through hardship, resilience, and hope.</p>
-                <a class="primary-button" href="characters.html">Learn More</a>
+                <div class="hero-actions">
+                    <a class="primary-button" href="characters.html">Explore the Story</a>
+                    <a class="secondary-button" href="contact.html">Book &amp; Author Inquiries</a>
+                </div>
+                <p class="hero-note">A journey through grief, obsession, and the dangerous need for closure.</p>
             </div>
         </section>
-        <section class="content-card novel-card" aria-labelledby="novel-title">
+
+        <section class="section-block story-section" aria-labelledby="novel-title">
             <div class="section-heading">
                 <span class="section-mark" aria-hidden="true">01</span>
                 <div>
@@ -58,25 +63,68 @@
                     <h2 id="novel-title">About the Novel</h2>
                 </div>
             </div>
-            <p>Amidst the western islands of the country of Drakemohr, a land shadowed by rumors of war, Sara begins a desperate odyssey after the mysterious disappearance of Ares, a man she deeply loved, and his sister, Estela. Sara sets her course toward the island of Santa Lea to find Ares, and to break the chains of an obsession that consumes her. Grief-stricken, she faces the fear of losing a loved one once again.</p>
-            <p>Blinded by the need for closure, Sara ventures toward the island of Santa Lea, and as she moves forward, she discovers that the sacrifices demanded to uncover the truth might be devastating. Ignoring warnings about the dangers that lurk ahead, Sara persists, unconcerned about the consequences for her physical and mental health, fueled by an aching hope of seeing Ares once more. “Los Sacrificios de Sara” is a novel that narrates Sara’s personal journey, where every step hides a new peril.</p>
+            <div class="story-layout">
+                <div class="story-copy content-card">
+                    <p>Amidst the western islands of the country of Drakemohr, a land shadowed by rumors of war, Sara begins a desperate odyssey after the mysterious disappearance of Ares, a man she deeply loved, and his sister, Estela. Sara sets her course toward the island of Santa Lea to find Ares, and to break the chains of an obsession that consumes her. Grief-stricken, she faces the fear of losing a loved one once again.</p>
+                    <p>Blinded by the need for closure, Sara ventures toward the island of Santa Lea, and as she moves forward, she discovers that the sacrifices demanded to uncover the truth might be devastating. Ignoring warnings about the dangers that lurk ahead, Sara persists, unconcerned about the consequences for her physical and mental health, fueled by an aching hope of seeing Ares once more. “Los Sacrificios de Sara” is a novel that narrates Sara’s personal journey, where every step hides a new peril.</p>
+                    <a class="text-link" href="characters.html">Explore the story guide <span aria-hidden="true">→</span></a>
+                </div>
+                <aside class="story-aside content-card" aria-label="Book details">
+                    <p class="eyebrow">At a glance</p>
+                    <dl class="book-facts">
+                        <div><dt>Title</dt><dd>Los Sacrificios de Sara</dd></div>
+                        <div><dt>Edition</dt><dd>Part I · Softcover</dd></div>
+                        <div><dt>Genre</dt><dd>Psychological drama</dd></div>
+                        <div><dt>Author</dt><dd>Lorenzo Iván Salamanca Córdoba</dd></div>
+                    </dl>
+                    <a class="text-link" href="contact.html">Ask about the book <span aria-hidden="true">→</span></a>
+                </aside>
+            </div>
         </section>
-        <section class="content-card featured-section" aria-labelledby="featured-title">
+
+        <section class="section-block themes-section" aria-labelledby="themes-title">
             <div class="section-heading">
                 <span class="section-mark" aria-hidden="true">02</span>
                 <div>
-                    <p class="eyebrow">Character spotlight</p>
-                    <h2 id="featured-title">Featured Character</h2>
+                    <p class="eyebrow">The emotional landscape</p>
+                    <h2 id="themes-title">Themes at the Heart of the Story</h2>
                 </div>
             </div>
-            <article class="featured-character">
+            <div class="theme-grid">
+                <article class="theme-card"><span class="theme-number">01</span><h3>Grief</h3><p>The pain of disappearance and the fear of losing someone once more.</p></article>
+                <article class="theme-card"><span class="theme-number">02</span><h3>Obsession</h3><p>A need that can narrow a person's world and shape every decision.</p></article>
+                <article class="theme-card"><span class="theme-number">03</span><h3>Hope</h3><p>The fragile belief that the truth may lead to reunion and peace.</p></article>
+                <article class="theme-card"><span class="theme-number">04</span><h3>Sacrifice</h3><p>The cost of pursuing answers when the consequences may be devastating.</p></article>
+            </div>
+            <a class="text-link section-link" href="characters.html">Visit Characters &amp; Themes <span aria-hidden="true">→</span></a>
+        </section>
+
+        <section class="section-block featured-section" aria-labelledby="featured-title">
+            <div class="section-heading">
+                <span class="section-mark" aria-hidden="true">03</span>
+                <div>
+                    <p class="eyebrow">Character spotlight</p>
+                    <h2 id="featured-title">Meet Sara</h2>
+                </div>
+            </div>
+            <article class="featured-character content-card">
                 <div class="character-monogram" aria-hidden="true">S</div>
                 <div class="character-copy">
+                    <p class="eyebrow">The protagonist</p>
                     <h3>Sara</h3>
-                    <p>Sara faces difficult challenges while striving to protect and support those she loves.</p>
-                    <a class="text-link" href="characters.html">Meet the Characters <span aria-hidden="true">→</span></a>
+                    <p>Sara faces difficult challenges while striving to protect and support those she loves. Her search for Ares draws her toward Santa Lea, where the pursuit of truth may demand more than she is prepared to give.</p>
+                    <a class="text-link" href="characters.html#story-guide">Explore the story guide <span aria-hidden="true">→</span></a>
                 </div>
             </article>
+        </section>
+
+        <section class="announcement-panel" aria-labelledby="updates-title">
+            <div>
+                <p class="eyebrow">News &amp; inquiries</p>
+                <h2 id="updates-title">Stay Connected to the Story</h2>
+                <p>Information about book availability, author presentations, and future updates can be requested through the contact page. Announcements will be shared when details are confirmed.</p>
+            </div>
+            <a class="primary-button" href="contact.html">Contact the Author</a>
         </section>
     </main>
     <footer class="site-footer">
@@ -84,9 +132,16 @@
             <div class="footer-project">
                 <p class="footer-brand">Los Sacrificios de Sara</p>
                 <p>Discover the story. Explore its world.</p>
+                <p class="footer-author">Created by Lorenzo Iván Salamanca Córdoba</p>
             </div>
-            <a class="footer-link" href="references.html">References</a>
-            <p class="footer-credit">&copy; <span id="currentYear"></span> Los Sacrificios de Sara</p>
+            <nav class="footer-links" aria-label="Footer navigation">
+                <a class="footer-link" href="characters.html">Characters &amp; Themes</a>
+                <a class="footer-link" href="contact.html">Contact</a>
+                <a class="footer-link" href="references.html">References &amp; Attributions</a>
+                <a class="footer-link" href="siteplan.html">Site Plan</a>
+                <a class="footer-link" id="demo-video-link" href="#" hidden>Project Demonstration</a>
+            </nav>
+            <p class="footer-credit">&copy; <span id="current-year"></span> Los Sacrificios de Sara</p>
         </div>
     </footer>
 </body>

@@ -1,0 +1,164 @@
+[
+  {
+    "id": "sara",
+    "title": "Sara",
+    "category": "Character",
+    "description": "Sara is the central character of the novel. After Ares and Estela disappear, she begins a journey toward Santa Lea in search of Ares.",
+    "narrativeRole": "Protagonist whose search for answers drives the story.",
+    "relatedElements": "Ares, Estela, Santa Lea, grief, hope",
+    "readingNote": "Sara is a determined woman, but vulnerable to the emotional and physical cost of her search."
+  },
+  {
+    "id": "ares",
+    "title": "Ares",
+    "category": "Character",
+    "description": "Ares is a man Sara deeply loved. His mysterious disappearance is one of the events that sets her journey in motion.",
+    "narrativeRole": "The absent loved one at the center of Sara's search.",
+    "relatedElements": "Sara, Estela, disappearance, Santa Lea",
+    "readingNote": "Ares and Sara were boyfriends once, but they broke up. If Sara finds Ares, she wants him in her life again."
+  },
+  {
+    "id": "estela",
+    "title": "Estela",
+    "category": "Character",
+    "description": "Estela is Ares's sister, and she disappears alongside Ares.",
+    "narrativeRole": "A second disappearance that deepens the uncertainty surrounding Ares.",
+    "relatedElements": "Ares, Sara, disappearance",
+    "readingNote": "Estela is, probably, the one to blame for giving information carelessly about Sara, Ares, and their friends."
+  },
+  {
+    "id": "drakemohr",
+    "title": "Drakemohr",
+    "category": "Setting",
+    "description": "Drakemohr is the country in which the story's western islands are located.",
+    "narrativeRole": "The wider geographical and political setting.",
+    "relatedElements": "Western islands, rumors of war, Santa Lea",
+    "readingNote": "Sarmonstol is on a different country, right at the south of Drakemohr, called Maselih."
+  },
+  {
+    "id": "western-islands",
+    "title": "The Western Islands",
+    "category": "Setting",
+    "description": "The western islands of Drakemohr form the broad setting of the most important chapters of the story.",
+    "narrativeRole": "The regional backdrop for Sara's odyssey.",
+    "relatedElements": "Drakemohr, Santa Lea, rumors of war",
+    "readingNote": "The islands are named: Colmillo, Canal, Compuerta, the District, and the Devil's Treasure (Santa Lea)."
+  },
+  {
+    "id": "santa-lea",
+    "title": "Santa Lea",
+    "category": "Setting",
+    "description": "Santa Lea is the island toward which Sara sets her course as she attempts to find Ares and uncover the truth.",
+    "narrativeRole": "The destination that gives Sara's search a concrete direction.",
+    "relatedElements": "Sara, Ares, search, truth",
+    "readingNote": "There is a tribal group living there, expelled from Drakemohr civilization about three hundred years ago."
+  },
+  {
+    "id": "rumors-of-war",
+    "title": "Rumors of War",
+    "category": "Narrative Context",
+    "description": "The country of Drakemohr is a land shadowed by rumors of war.",
+    "narrativeRole": "Establishes uncertainty and tension beyond Sara's personal struggle.",
+    "relatedElements": "Drakemohr, western islands, danger",
+    "readingNote": "The main front of the war on the west is located on an island beyond Compuerta island. It is called the Security District. The place is divided into nine urban counties, and it has the purpose of being a refuge and a resort for a multinational community."
+  },
+  {
+    "id": "disappearance",
+    "title": "The Disappearance",
+    "category": "Narrative Context",
+    "description": "Ares and his sister Estela mysteriously disappear. Sara's response to this absence becomes the catalyst for her journey.",
+    "narrativeRole": "The central unanswered event introduced by the synopsis.",
+    "relatedElements": "Ares, Estela, Sara, search for answers",
+    "readingNote": "No one knows the cause and circumstances of their disappearance."
+  },
+  {
+    "id": "search-for-ares",
+    "title": "The Search for Ares",
+    "category": "Motivation",
+    "description": "Sara travels toward Santa Lea because she hopes to find Ares and understand what happened.",
+    "narrativeRole": "The external objective driving the protagonist forward.",
+    "relatedElements": "Sara, Ares, Santa Lea, hope",
+    "readingNote": "The search is urgent and emotionally consuming."
+  },
+  {
+    "id": "obsession",
+    "title": "Obsession",
+    "category": "Theme",
+    "description": "There is an obsession that consumes Sara and shapes her determination to continue despite warnings.",
+    "narrativeRole": "An internal force that complicates the protagonist's decisions.",
+    "relatedElements": "Sara, grief, closure, search for Ares",
+    "readingNote": "Sara risks her life in so many ways trying to find Ares."
+  },
+  {
+    "id": "grief",
+    "title": "Grief",
+    "category": "Theme",
+    "description": "Sara is grief-stricken after the disappearance of people who matter deeply to her.",
+    "narrativeRole": "An emotional foundation for the protagonist's journey.",
+    "relatedElements": "Sara, Ares, Estela, fear of loss",
+    "readingNote": "Sara's grief is connected to her fear of experiencing another loss."
+  },
+  {
+    "id": "fear-of-loss",
+    "title": "Fear of Losing a Loved One",
+    "category": "Theme",
+    "description": "Sara faces the fear of losing a loved one once again, a fear intensified by the disappearance of Ares and Estela.",
+    "narrativeRole": "A personal stake behind Sara's determination.",
+    "relatedElements": "Sara, Ares, Estela, grief",
+    "readingNote": "This is part of Sara's permanent emotional state."
+  },
+  {
+    "id": "closure",
+    "title": "The Need for Closure",
+    "category": "Motivation",
+    "description": "Blinded by the need for closure, Sara continues toward Santa Lea despite warnings about the dangers ahead.",
+    "narrativeRole": "A motive that pushes the protagonist to persist.",
+    "relatedElements": "Sara, search for Ares, truth, obsession",
+    "readingNote": "The need for closure is connected with Sara's willingness to face risk. She has an urge to bring Ares back home with her."
+  },
+  {
+    "id": "physical-health",
+    "title": "Physical Health",
+    "category": "Narrative Context",
+    "description": "Sara persists in her journey without concern for the consequences that it may have for her physical health.",
+    "narrativeRole": "One dimension of the personal cost attached to the journey.",
+    "relatedElements": "Sara, danger, sacrifice, journey",
+    "readingNote": "At some point in her journey, Sara faces terrible conditions inside a prision."
+  },
+  {
+    "id": "mental-health",
+    "title": "Mental Health",
+    "category": "Narrative Context",
+    "description": "The novel identifies Sara's mental health as something that may be affected by the sacrifices required to uncover the truth.",
+    "narrativeRole": "A psychological stake in the protagonist's pursuit.",
+    "relatedElements": "Sara, obsession, grief, closure",
+    "readingNote": "Post-traumatic stress disorder, or PTSD, can develop in a person who has experienced severe psychological trauma. Collateral damage can be justified, if the gain outweighs the cost. How many lives do Sara think Ares' life is worth?."
+  },
+  {
+    "id": "hope",
+    "title": "Hope of Reunion",
+    "category": "Motivation",
+    "description": "Sara is fueled by an aching hope that she may see Ares once more.",
+    "narrativeRole": "An emotional force that sustains the search.",
+    "relatedElements": "Sara, Ares, search for Ares, closure",
+    "readingNote": "Hope is powerful, but can be misguided. If Sara were a better person, she wouldn't be there."
+  },
+  {
+    "id": "sacrifice",
+    "title": "Sacrifice",
+    "category": "Theme",
+    "description": "In this novel, the search for truth is a journey that may demand devastating sacrifices.",
+    "narrativeRole": "The central thematic question suggested by the novel's title.",
+    "relatedElements": "Sara, truth, physical health, mental health",
+    "readingNote": "Freedom is what you do with what's been done to you."
+  },
+  {
+    "id": "personal-journey",
+    "title": "Sara's Personal Journey",
+    "category": "Narrative Context",
+    "description": "The novel is about Sara's personal journey, with every step hiding a new peril.",
+    "narrativeRole": "The broad narrative arc connecting the novel's emotional and external conflicts.",
+    "relatedElements": "Sara, Santa Lea, danger, sacrifice",
+    "readingNote": "Sara's obsession with Ares brings nothing but destruction - to other people and to her friends."
+  }
+]

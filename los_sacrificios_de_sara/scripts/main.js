@@ -2,10 +2,19 @@ const root = document.documentElement;
 const menuButton = document.querySelector("#menu-toggle");
 const navigation = document.querySelector("#primary-navigation");
 const themeButton = document.querySelector("#theme-toggle");
-const yearOutput = document.querySelector("#currentYear");
+const yearOutput = document.querySelector("#currentYear, #current-year");
+const demoVideoLink = document.querySelector("#demo-video-link");
+const DEMO_VIDEO_URL = "";
 
 if (yearOutput) {
-    yearOutput.textContent = new Date().getFullYear();
+    yearOutput.textContent = String(new Date().getFullYear());
+}
+
+if (demoVideoLink && DEMO_VIDEO_URL) {
+    demoVideoLink.href = DEMO_VIDEO_URL;
+    demoVideoLink.target = "_blank";
+    demoVideoLink.rel = "noopener noreferrer";
+    demoVideoLink.hidden = false;
 }
 
 if (menuButton && navigation) {
@@ -34,26 +43,36 @@ if (menuButton && navigation) {
     });
 }
 
-const savedTheme = localStorage.getItem("lsds-theme");
-if (savedTheme === "dark") {
-    root.dataset.theme = "dark";
-    themeButton?.setAttribute("aria-pressed", "true");
-    themeButton?.setAttribute("aria-label", "Switch to light theme");
+const applyTheme = (theme) => {
+    if (theme === "dark") {
+        root.dataset.theme = "dark";
+    } else {
+        delete root.dataset.theme;
+    }
+
+    themeButton?.setAttribute("aria-pressed", String(theme === "dark"));
+    themeButton?.setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+};
+
+let savedTheme = "light";
+
+try {
+    savedTheme = localStorage.getItem("lsds-theme") || "light";
+} catch {
+    savedTheme = "light";
 }
 
-if (themeButton) {
-    themeButton.addEventListener("click", () => {
-        const isDark = root.dataset.theme === "dark";
-        if (isDark) {
-            delete root.dataset.theme;
-            localStorage.setItem("lsds-theme", "light");
-            themeButton.setAttribute("aria-pressed", "false");
-            themeButton.setAttribute("aria-label", "Switch to dark theme");
-        } else {
-            root.dataset.theme = "dark";
-            localStorage.setItem("lsds-theme", "dark");
-            themeButton.setAttribute("aria-pressed", "true");
-            themeButton.setAttribute("aria-label", "Switch to light theme");
-        }
-    });
-}
+applyTheme(savedTheme);
+
+themeButton?.addEventListener("click", () => {
+    const isDark = root.dataset.theme === "dark";
+    const nextTheme = isDark ? "light" : "dark";
+
+    applyTheme(nextTheme);
+
+    try {
+        localStorage.setItem("lsds-theme", nextTheme);
+    } catch {
+        themeButton.setAttribute("aria-label", "Theme preference cannot be saved in this browser");
+    }
+});
